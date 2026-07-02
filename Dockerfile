@@ -18,4 +18,5 @@ ENV OMP_DB_PATH=/app/data/omp.db
 
 EXPOSE 3456
 
+# OMP Server
 CMD ["node", "dist/index.js"]
