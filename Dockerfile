@@ -1,7 +1,7 @@
 FROM node:22-alpine AS builder
 WORKDIR /app
 COPY packages/server/package*.json ./
-RUN npm ci
+RUN npm install
 COPY packages/server/src ./src
 COPY packages/server/tsconfig.json ./
 RUN npm run build
