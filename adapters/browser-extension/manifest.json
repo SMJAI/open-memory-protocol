@@ -1,10 +1,11 @@
 {
   "manifest_version": 3,
   "name": "OMP Bridge",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Open Memory Protocol — share AI memory across Claude, ChatGPT, Gemini and more",
   "permissions": ["storage", "activeTab", "tabs"],
   "host_permissions": [
+    "https://omp-server-production.up.railway.app/*",
     "http://localhost:3456/*",
     "http://127.0.0.1:3456/*",
     "https://claude.ai/*",

@@ -38,9 +38,29 @@ Any AI tool that implements OMP can instantly share memory with any other OMP-co
 
 ## Quick Start
 
-> **Requirements:** Node.js 22 or newer
+### Option A — Hosted server (zero setup)
 
-### 1. Run your memory server
+The OMP reference server is publicly hosted. Just point your tools at it:
+
+```
+https://omp-server-production.up.railway.app
+```
+
+```bash
+curl https://omp-server-production.up.railway.app/v1/health
+# {"status":"ok","version":"0.1","compliance":"OMP-Core","memories_count":0}
+```
+
+Mobile PWA — open on any phone, no install needed:
+```
+https://omp-server-production.up.railway.app/app
+```
+
+---
+
+### Option B — Self-hosted (your own server)
+
+> **Requirements:** Node.js 22 or newer
 
 ```bash
 npx omp-server

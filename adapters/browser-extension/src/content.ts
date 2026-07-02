@@ -345,7 +345,7 @@ function startAutoSave(server: string, apiKey: string) {
 
 async function init() {
   const result = await chrome.storage.sync.get(['ompServer', 'ompApiKey', 'ompAutoInject'])
-  const server   = (result.ompServer   as string)  || 'http://localhost:3456'
+  const server   = (result.ompServer   as string)  || 'https://omp-server-production.up.railway.app'
   const apiKey   = (result.ompApiKey   as string)  || ''
   const autoInject = result.ompAutoInject === true
 

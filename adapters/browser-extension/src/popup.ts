@@ -21,7 +21,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   }
 
   const stored = await chrome.storage.sync.get(['ompServer', 'ompApiKey', 'ompAutoInject'])
-  serverInput.value   = (stored.ompServer  as string) || 'http://localhost:3456'
+  serverInput.value   = (stored.ompServer  as string) || 'https://omp-server-production.up.railway.app'
   apiKeyInput.value   = (stored.ompApiKey  as string) || ''
   autoInjectCb.checked = stored.ompAutoInject === true
   updateSlider(autoInjectCb.checked)
