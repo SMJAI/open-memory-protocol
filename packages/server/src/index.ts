@@ -23,7 +23,7 @@ app.use(express.json({ limit: '1mb' }))
 
 app.use((req, res, next) => {
   if (req.path === '/v1/health') return next()
-  if (req.path === '/app' || req.path === '/manifest.json' || req.path.startsWith('/icons')) return next()
+  if (req.path === '/' || req.path === '/app' || req.path === '/manifest.json' || req.path.startsWith('/icons')) return next()
   if (!API_KEY) return next()
 
   const auth = req.headers.authorization
@@ -32,6 +32,8 @@ app.use((req, res, next) => {
   }
   next()
 })
+
+app.get('/', (_req, res) => res.redirect('/app'))
 
 app.get('/v1/health', (_req, res) => {
   res.json({
