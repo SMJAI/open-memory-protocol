@@ -3,8 +3,14 @@
 > An open standard for portable, interoperable AI memory across tools, sessions, and devices.
 
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
-[![Spec Version](https://img.shields.io/badge/spec-v0.2-green.svg)](SPEC.md)
-[![Discord](https://img.shields.io/badge/community-discord-7289da.svg)](#community)
+[![Spec Version](https://img.shields.io/badge/spec-v0.4-green.svg)](SPEC.md)
+[![Server](https://img.shields.io/badge/server-live%20on%20Railway-brightgreen.svg)](https://omp-server-production.up.railway.app/v1/health)
+[![GitHub](https://img.shields.io/badge/GitHub-SMJAI%2Fopen--memory--protocol-black.svg)](https://github.com/SMJAI/open-memory-protocol)
+
+**Try it now — no install needed:**
+```
+https://omp-server-production.up.railway.app/app
+```
 
 ---
 
@@ -80,6 +86,8 @@ curl http://localhost:3456/v1/health
 ```
 
 ### 2. Connect Claude (via MCP)
+
+> Replace `http://localhost:3456` with `https://omp-server-production.up.railway.app` if using the hosted server.
 
 Find your Claude Desktop config file:
 
@@ -274,9 +282,9 @@ Read the full specification: [SPEC.md](SPEC.md)
 | GitHub Copilot | ✅ Working | `omp inject --for copilot` — writes `.github/copilot-instructions.md` |
 | Codex CLI | ✅ Working | `omp inject --for codex` — writes `AGENTS.md` |
 | Any AI CLI | ✅ Working | `omp context \| <cli>` or `omp save` |
-| Mobile (PWA) | ✅ Working | Open `http://YOUR_PC_IP:3456/app` on phone — bookmark it |
+| Mobile (PWA) | ✅ Working | Open [`/app`](https://omp-server-production.up.railway.app/app) on phone → Add to Home Screen |
 | Mobile (iOS Shortcut) | ✅ Working | One tap → copies OMP context → paste into any app |
-| Remote / cloud | ✅ Working | Deploy to Railway / fly.io / Docker — see [adapters/mobile](adapters/mobile) |
+| Remote / cloud | ✅ Live | Hosted at `omp-server-production.up.railway.app` — or self-host on Railway / fly.io / Docker |
 | Custom (REST) | ✅ Available | Any HTTP client |
 
 ### AI Coding Tools (Claude Code, Cursor, Copilot, Codex CLI)
@@ -392,8 +400,8 @@ OMP is designed on these principles:
 - [x] v0.1 — Core spec, reference server, MCP adapter
 - [x] v0.2 — AI memory extraction, conversation compression, MCP resources + prompts
 - [x] v0.3 — Cross-model conversation handoff (browser extension + `/v1/conversations` + `/v1/handoff`)
-- [x] v0.4 — Mobile PWA, iOS Shortcut, remote hosting (Railway / fly.io / Docker)
-- [ ] v0.4 — Semantic search with embeddings, pgvector support
+- [x] v0.4 — Mobile PWA, iOS Shortcut, CLI adapter, remote hosting (live on Railway)
+- [ ] v0.5 — Semantic search with embeddings, pgvector support
 - [ ] v0.5 — Memory namespacing (per-project memories)
 - [ ] v0.6 — Multi-user support, access control
 - [ ] v1.0 — Stable spec, submitted to open standards body
