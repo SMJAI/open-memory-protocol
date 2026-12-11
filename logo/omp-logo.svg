@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Open Memory Protocol logo">
+  <title>Open Memory Protocol</title>
+  <rect width="512" height="512" rx="112" fill="#0B1220"/>
+  <circle cx="256" cy="268" r="150" fill="none" stroke="#1E3A4C" stroke-width="12"/>
+  <g stroke="#2DD4BF" stroke-width="14" stroke-linecap="round">
+    <line x1="256" y1="268" x2="256" y2="118"/>
+    <line x1="256" y1="268" x2="386" y2="343"/>
+    <line x1="256" y1="268" x2="126" y2="343"/>
+  </g>
+  <g fill="#F8FAFC">
+    <circle cx="256" cy="118" r="32"/>
+    <circle cx="386" cy="343" r="32"/>
+    <circle cx="126" cy="343" r="32"/>
+  </g>
+  <circle cx="256" cy="268" r="52" fill="#2DD4BF"/>
+  <circle cx="256" cy="268" r="20" fill="#0B1220"/>
+</svg>
