@@ -1,6 +1,12 @@
+<p align="center">
+  <img src="logo/omp-logo.svg" alt="Open Memory Protocol logo" width="120">
+</p>
+
 # Open Memory Protocol (OMP)
 
 > An open standard for portable, interoperable AI memory across tools, sessions, and devices.
+
+> **Part of the joint effort:** this project contributes to the [Open Memory Protocol Initiative](https://openmemoryprotocol.org), the shared OMP specification developed with the AI Disclosures Project, Mozilla, IBM and others. See the [joint specification repository](https://github.com/The-AI-Disclosures-Project/Open-Memory-Protocol) and [the design proposal from this repo](https://github.com/The-AI-Disclosures-Project/Open-Memory-Protocol/issues/104).
 
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 [![Spec Version](https://img.shields.io/badge/spec-v0.4-green.svg)](SPEC.md)
@@ -404,7 +410,7 @@ OMP is designed on these principles:
 - [ ] v0.5 — Semantic search with embeddings, pgvector support
 - [ ] v0.5 — Memory namespacing (per-project memories)
 - [ ] v0.6 — Multi-user support, access control
-- [ ] v1.0 — Stable spec, submitted to open standards body
+- [ ] Align with the joint OMP specification (SPEC v0.6.1 / RUNTIME v0.1) at [openmemoryprotocol.org](https://openmemoryprotocol.org)
 
 ---
 
